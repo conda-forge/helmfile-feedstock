@@ -1,6 +1,6 @@
 context:
   name: helmfile
-  version: "1.9.0"
+  version: "1.10.0"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/helmfile/helmfile/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: d9f4068c7be1a9501426aeb9f4f76f7091ca29fa6d34f2bfd82250fbc9c0b360
+  sha256: ed52ba1d9e9542569814378d6b3252af6255dddb1599c205be2a759c3d98f7d6
   target_directory: src
 
 build:
